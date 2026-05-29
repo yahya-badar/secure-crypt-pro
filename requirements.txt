@@ -1,0 +1,15 @@
+# GUI — built into Python standard library
+# tkinter  (no install needed)
+
+# Image processing & OCR
+Pillow>=9.5.0
+pytesseract>=0.3.10
+
+# Clipboard support
+pyperclip>=1.8.2
+
+# Word document support (optional — for .docx reading)
+python-docx>=0.8.11
+
+# AES encryption (if extending to AES tab)
+pycryptodome>=3.18.0
